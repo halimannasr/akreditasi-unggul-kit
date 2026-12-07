@@ -10,7 +10,7 @@ Berlaku untuk akreditasi **institusi (BAN-PT)** dan **program studi (BAN-PT dan 
 
 <!-- Ceritakan pengalaman tim Anda di sini: kampus/instrumen apa, berapa orang, bagaimana 7 hari itu berjalan, peran AI, apa yang paling membantu, dan pelajaran yang dipetik. Jangan sertakan data internal kampus. -->
 
-*(Diisi oleh penulis.)*
+ini toolkit yang kami buat ketika kami diminta mempersiapkan akreditasi dalam waktu yang sangat efisien.
 
 ## Isi
 
